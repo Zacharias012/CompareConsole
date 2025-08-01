@@ -1,0 +1,14 @@
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\bin\Debug\net9.0-windows\CompareConsole.exe
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\bin\Debug\net9.0-windows\CompareConsole.deps.json
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\bin\Debug\net9.0-windows\CompareConsole.runtimeconfig.json
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\bin\Debug\net9.0-windows\CompareConsole.dll
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\bin\Debug\net9.0-windows\CompareConsole.pdb
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.AssemblyInfoInputs.cache
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.AssemblyInfo.cs
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.csproj.CoreCompileInputs.cache
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.dll
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\refint\CompareConsole.dll
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.pdb
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\CompareConsole.genruntimeconfig.cache
+C:\Users\zacha\RiderProjects\CompareConsole\CompareConsole\obj\Debug\net9.0-windows\ref\CompareConsole.dll
